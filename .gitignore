@@ -1,0 +1,10 @@
+# Your real family never goes into git
+/my-family/
+passphrase.txt
+!/sample-family/passphrase.txt
+
+# Built files
+/dist/
+node_modules/
+.wrangler/
+.DS_Store

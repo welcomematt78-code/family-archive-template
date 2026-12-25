@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+<title>A family archive</title>
+<link rel="icon" href="lamp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="gate.js"></script>
+</head>
+<body>
+<main id="gate">
+  <div class="gate-box">
+    <img src="lamp.svg" alt="" width="76" height="76">
+    <h1>A family archive</h1>
+    <p>This archive is private. Enter the family passphrase to open it.</p>
+    <form id="gate-form">
+      <label for="passphrase">Passphrase</label>
+      <input id="passphrase" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required>
+      <button id="open" type="submit">Open the archive</button>
+    </form>
+    <p id="gate-message" role="status"></p>
+    <noscript><p>This page needs JavaScript to open the archive.</p></noscript>
+    <p class="gate-help">No passphrase? Ask the person who sent you this link.</p>
+  </div>
+</main>
+
+<div id="site" hidden>
+  <header class="top">
+    <a class="brand" href="#tree"><img src="lamp.svg" alt="" width="34" height="34"><span id="site-title"></span></a>
+    <nav aria-label="Main">
+      <a href="#tree">Tree</a><a href="#people">People</a><a href="#stories">Stories</a><a href="#timeline">Timeline</a>
+    </nav>
+    <button id="lock" type="button">Lock</button>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <footer id="foot"></footer>
+</div>
+
+<dialog id="profile" aria-labelledby="profile-name"></dialog>
+<dialog id="viewer" aria-label="Photo viewer"></dialog>
+</body>
+</html>

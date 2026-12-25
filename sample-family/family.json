@@ -1,0 +1,157 @@
+{
+  "title": "The Vale & Larkin Archive",
+  "intro": "Lighthouse keepers, bakers and ferry pilots of Port Ellery. Everyone here is made up.",
+  "start": "juniper",
+  "updated": "2026-12-24",
+  "hideLivingBirthDates": true,
+  "lines": [
+    { "id": "vale", "name": "Vale", "color": "#c8372d" },
+    { "id": "quill", "name": "Quill", "color": "#b97a08" },
+    { "id": "larkin", "name": "Larkin", "color": "#2b5fa6" },
+    { "id": "moss", "name": "Moss", "color": "#4d7a3c" }
+  ],
+  "people": [
+    {
+      "id": "juniper", "name": "Juniper Vale", "line": "vale", "living": true,
+      "born": { "date": "2016-05-02", "place": "Port Ellery" },
+      "parents": ["theo", "ines"], "photo": "juniper.svg", "status": "documented",
+      "story": ["Juniper is the reason this archive exists. She asked who turned the light on before there were switches, and nobody could give her a short answer."]
+    },
+    {
+      "id": "theo", "name": "Theo Vale", "line": "vale", "living": true,
+      "born": { "date": "1984-09-17", "place": "Port Ellery" },
+      "parents": ["fenwick", "odette"], "partners": ["ines"], "photo": "theo.svg", "status": "documented",
+      "work": "Boat builder",
+      "story": ["Theo repairs wooden boats in the shed his grandfather used for storing lamp oil. It still smells of it in warm weather."]
+    },
+    {
+      "id": "ines", "name": "Ines Larkin", "line": "larkin", "living": true,
+      "born": { "date": "1986-01-30", "place": "Thornwick" },
+      "parents": ["silas", "marigold"], "partners": ["theo"], "photo": "ines.svg", "status": "documented",
+      "work": "Harbor engineer",
+      "story": ["Ines grew up on the ferry her father piloted and could read a tide table before she could read a clock."]
+    },
+    {
+      "id": "clementine", "name": "Clementine Vale", "line": "vale", "living": true,
+      "born": { "date": "1981-06-11", "place": "Port Ellery" },
+      "parents": ["fenwick", "odette"], "photo": "clementine.svg", "status": "documented",
+      "work": "Archivist",
+      "story": ["Clementine found the lighthouse log behind a radiator and has been the family's keeper of paper ever since."]
+    },
+    {
+      "id": "fenwick", "name": "Fenwick Vale", "line": "vale",
+      "born": { "date": "1951-03-08", "place": "Kettle Bay Light" },
+      "died": { "date": "2019-10-21", "place": "Port Ellery" },
+      "parents": ["cornelius", "beatrix"], "partners": ["odette"], "photo": "fenwick.svg", "status": "documented",
+      "work": "Last keeper of Kettle Bay Light",
+      "summary": "Born in the lighthouse, and the last person paid to look after it.",
+      "story": [
+        "Fenwick was born in the keeper's cottage during a power cut, which his mother considered appropriate.",
+        "He took over the light in 1974 and handed the keys to an engineer with a clipboard in 1989, when the lamp became automatic. He walked up to check on it every Sunday anyway."
+      ],
+      "media": [{ "file": "lighthouse.svg", "caption": "Kettle Bay Light at dusk, painted by a visitor", "date": "about 1975" }],
+      "sources": ["Birth entry, Port Ellery register, 1951", "Letter of appointment, 1974"]
+    },
+    {
+      "id": "odette", "name": "Odette Quill", "line": "quill", "living": true,
+      "born": { "date": "1954-12-03", "place": "Port Ellery" },
+      "parents": ["barnaby", "sorrel"], "partners": ["fenwick"], "photo": "odette.svg", "status": "documented",
+      "work": "Baker",
+      "story": ["Odette ran the bakery on Salt Lane for thirty-one years and still judges a loaf by knocking on it."],
+      "media": [{ "file": "recipe-card.svg", "caption": "Her father's storm bread recipe", "date": "about 1960" }]
+    },
+    {
+      "id": "silas", "name": "Silas Larkin", "line": "larkin",
+      "born": { "date": "1949-07-26", "place": "Thornwick" },
+      "died": { "date": "2021-02-14", "place": "Thornwick" },
+      "parents": ["jasper", "tansy"], "partners": ["marigold"], "photo": "silas.svg", "status": "documented",
+      "work": "Ferry pilot",
+      "summary": "Forty years on the Thornwick crossing, and never once early.",
+      "story": [
+        "Silas piloted the ferry between Thornwick and Port Ellery. He believed a boat that left early was worse than a boat that sank, because at least people would hear about the second one.",
+        "He met Marigold when she missed the last sailing and he went back for her."
+      ],
+      "film": {
+        "youtube": "aqz-KE-bpKQ", "title": "The Last Sailing", "length": "10:35", "year": "2008",
+        "note": "This shows how a family film looks on a profile. The film that plays is a stand-in: Big Buck Bunny, © Blender Foundation, shared under Creative Commons Attribution 3.0."
+      },
+      "media": [{ "file": "ferry.svg", "caption": "The Thornwick ferry on a calm morning", "date": "1982" }],
+      "sources": ["Pilot's licence, 1973", "Interview with Marigold Moss, 2022"]
+    },
+    {
+      "id": "marigold", "name": "Marigold Moss", "line": "moss", "living": true,
+      "born": { "date": "1952-04-19", "place": "Upper Thornwick" },
+      "parents": ["hollis"], "partners": ["silas"], "photo": "marigold.svg", "status": "documented",
+      "work": "Music teacher",
+      "story": ["Marigold taught piano to three generations of Thornwick children, most of whom she can still identify by their mistakes."]
+    },
+    {
+      "id": "cornelius", "name": "Cornelius Vale", "line": "vale",
+      "born": { "date": "1919-02-11", "place": "Port Ellery" },
+      "died": { "date": "1998-08-30", "place": "Port Ellery" },
+      "parents": ["larch"], "partners": ["beatrix"], "photo": "cornelius.svg", "status": "documented",
+      "work": "Keeper of Kettle Bay Light",
+      "summary": "He turned a two-ton lens by hand through the worst night of 1943.",
+      "story": [
+        "Cornelius was posted to Kettle Bay Light at twenty-one. He expected to stay one winter.",
+        "On the night of 8 November 1943 the clockwork that turned the lens failed in a gale. The log says he turned it by hand from five past two until daylight. Fourteen boats came in.",
+        "His letter about it, written the next day, spends more words on the hens."
+      ],
+      "media": [
+        { "file": "letter-1943.svg", "caption": "Letter to Beatrix, the day after the gale", "date": "1943-11-09" },
+        { "file": "lightkeepers-log.svg", "caption": "The log for that week", "date": "1943" }
+      ],
+      "sources": ["Kettle Bay Light log, November 1943", "Letter to Beatrix, 9 November 1943"]
+    },
+    {
+      "id": "beatrix", "name": "Beatrix Vale", "bornName": "Beatrix Penhallow", "line": "vale",
+      "born": { "date": "1923-10-05", "place": "Saltmarsh" },
+      "died": { "date": "2007-01-12", "place": "Port Ellery" },
+      "partners": ["cornelius"], "photo": "beatrix.svg", "status": "documented",
+      "work": "Weather observer",
+      "story": ["Beatrix arrived at the lighthouse in 1946 with a second kettle. She sent the bay's weather readings by telegraph every morning for twenty-eight years."],
+      "sources": ["Marriage entry, Port Ellery register, 1946"]
+    },
+    {
+      "id": "barnaby", "name": "Barnaby Quill", "line": "quill",
+      "born": { "date": "1922-06-01", "place": "Port Ellery" },
+      "died": { "date": "1990-11-18", "place": "Port Ellery" },
+      "partners": ["sorrel"], "photo": "barnaby.svg", "status": "documented",
+      "work": "Baker",
+      "story": ["Barnaby baked through every storm on the principle that people coming home wet would want something warm. The shop sign said Quill & Son. The son never came, so Odette became it."],
+      "media": [{ "file": "bakery.svg", "caption": "The shop on Salt Lane", "date": "1958" }],
+      "sources": ["Trade directory, 1951"]
+    },
+    {
+      "id": "sorrel", "name": "Sorrel Quill", "line": "quill",
+      "born": { "date": "about 1926" }, "died": { "date": "1979" },
+      "partners": ["barnaby"], "status": "unconfirmed",
+      "story": ["We have Sorrel's name from the back of a photograph and her handwriting in the shop accounts. Her family before Port Ellery is still a blank page."]
+    },
+    {
+      "id": "jasper", "name": "Jasper Larkin", "line": "larkin",
+      "born": { "date": "1915-09-09", "place": "Thornwick" },
+      "died": { "date": "1988-05-23", "place": "Thornwick" },
+      "partners": ["tansy"], "photo": "jasper.svg", "status": "family story",
+      "work": "Boatman and fiddler",
+      "story": ["Family story says Jasper once rowed a piano across the strait. The piano exists. The rowing has not been proved."]
+    },
+    { "id": "tansy", "name": "Tansy Larkin", "line": "larkin", "born": { "date": "1921" }, "died": { "date": "2003" }, "partners": ["jasper"], "status": "family story" },
+    { "id": "hollis", "name": "Hollis Moss", "line": "moss", "born": { "date": "1924", "place": "Upper Thornwick" }, "died": { "date": "2001" }, "status": "documented", "work": "Beekeeper" },
+    { "id": "larch", "name": "Larch Vale", "line": "vale", "born": { "date": "about 1888" }, "died": { "date": "1961" }, "status": "unconfirmed", "work": "Net maker" }
+  ],
+  "stories": [
+    {
+      "id": "the-gale", "title": "The night the lens was turned by hand", "date": "1943-11-08", "image": "lighthouse.svg", "people": ["cornelius", "beatrix"],
+      "text": ["The gale of November 1943 stopped the clockwork at Kettle Bay Light. Cornelius Vale, alone at the station, put his shoulder to the lens and walked it round until morning.", "We know the hours from the log and the hens from his letter. Neither mentions that he was twenty-four."]
+    },
+    {
+      "id": "storm-bread", "title": "Storm bread", "date": "1958", "image": "bakery.svg", "people": ["barnaby", "odette"],
+      "text": ["When the harbor bell rang for bad weather, Barnaby Quill lit the second oven. The recipe is still used, including the instruction to knead until the wind drops."]
+    },
+    {
+      "id": "the-missed-ferry", "title": "The ferry that went back", "date": "1977", "image": "ferry.svg", "people": ["silas", "marigold"],
+      "text": ["Silas Larkin turned the Thornwick ferry around exactly once in forty years. The passenger on the pier was carrying sheet music and was not, she says, in any hurry."]
+    }
+  ]
+}
