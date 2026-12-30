@@ -1,0 +1,23 @@
+name: Sample archive feedback
+description: Share a test result or a specific suggestion.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use fictional examples only. Never attach family material, passphrases, real archives or security vulnerabilities.
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      description: Which browser, operating system and Node.js version did you use?
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you try?
+      description: Which part of the fictional sample or setup guide did you try? What would make it easier to use?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What one change would help you most?

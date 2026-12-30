@@ -1,6 +1,8 @@
 # Family Archive Template
 
-A family history website that only your family can read. It has a tree, profiles, photos and papers, stories, a timeline and films, all behind one passphrase.
+Turn a box of photos, letters and family stories into a website your relatives can explore. Start with a fictional family, then build a passphrase-protected archive on your computer and host it as a static site.
+
+[Try the sample](#try-it) · [Build your archive](docs/SETUP.md) · [Read the privacy limits](SECURITY.md)
 
 ![The family tree of a made-up family](docs/tree.jpg)
 
@@ -8,7 +10,7 @@ The Vale and Larkin families shown here are made up, and so is Port Ellery.
 
 ## Try it
 
-You need [Node.js](https://nodejs.org) 20.12 or newer. There is nothing else to install.
+Install [Node.js](https://nodejs.org) 20.12 or newer. [Download the sample project](https://github.com/welcomematt78-code/family-archive-template/archive/refs/heads/main.zip), unzip it, and open a terminal in the folder containing `package.json`. No extra packages are needed.
 
 ```bash
 npm start
@@ -19,6 +21,8 @@ Open http://localhost:4173 and enter the sample passphrase:
 ```text
 paper lantern harbor violin seven otters
 ```
+
+Follow a branch of the sample tree and open a profile. [Where did you get stuck?](https://github.com/welcomematt78-code/family-archive-template/issues/new?template=feedback.yml) Please use fictional examples in public issues.
 
 ## Make it yours
 
